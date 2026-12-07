@@ -1,3 +1,5 @@
+# My GitHub
+
 ## 🌍 Hello, World
 
 I'm Valentin, a software engineer and product owner from Gent, Belgium. Take a look at my profile and hit me up if you would like to contact me.
@@ -43,7 +45,7 @@ I'm Valentin, a software engineer and product owner from Gent, Belgium. Take a l
 [![My stats](https://github-readme-stats.vercel.app/api?username=valentingregoire&show_icons=true&theme=github_dark_dimmed&hide_border=true)](https://github.com/valentingregoire)
 </details>
 
-***
+---
 
 <p align="center">
   <a href="https://github.com/valentingregoire">
@@ -69,5 +71,7 @@ I'm Valentin, a software engineer and product owner from Gent, Belgium. Take a l
   </a>
 </p>
 <p align="center">
-  <a href="https://github.com/valentingregoire/valentingregoire/blob/main/README.md">Source code</a>
+  <a href="https://github.com/valentingregoire/valentingregoire/blob/main/README.md">
+    Source code
+  </a>
 </p>
